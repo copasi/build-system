@@ -39,3 +39,6 @@ release --branch release/Version-4.37 --comment stable --noscp
 ```
 
 To make minor adjustments to the build, such as the target SDK, target qt version or such, you'd modify the `build-system-intel/variables/darwin-intel`.
+
+### COPASI Release process
+How to use the workflows in this repository in building binaries for COPASI is described [here](doc/ReleaseProcess.md).
